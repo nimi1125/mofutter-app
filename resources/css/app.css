@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    color: #332C22;
+}
+
+.bg-color01{
+    background-color: #EBDECC;
+}
+
+.bg-color02{
+    background-color: #85C5C1;
+}
+
+.text-color01{
+    color: #85C5C1;
+}
